@@ -2,6 +2,10 @@ def add(a, b):
     return a + b
 
 
+def multiply(a, b):
+    return a * b
+
+
 def main():
     try:
         a = int(input("Первое число: "))
@@ -10,7 +14,13 @@ def main():
         print("Ошибка: введите целые числа.")
         return
 
-    print("Сумма:", add(a, b))
+    operation = input("Операция (+ или *): ").strip()
+    if operation == "+":
+        print("Результат:", add(a, b))
+    elif operation == "*":
+        print("Результат:", multiply(a, b))
+    else:
+        print("Ошибка: выберите + или *.")
 
 
 if __name__ == "__main__":
