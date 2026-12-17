@@ -3,8 +3,13 @@ def add(a, b):
 
 
 def main():
-    a = int(input("Первое число: "))
-    b = int(input("Второе число: "))
+    try:
+        a = int(input("Первое число: "))
+        b = int(input("Второе число: "))
+    except ValueError:
+        print("Ошибка: введите целые числа.")
+        return
+
     print("Сумма:", add(a, b))
 
 
